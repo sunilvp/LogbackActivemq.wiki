@@ -8,7 +8,7 @@ First steps for Logback configuration:
 * Then in any file you can start using the logger and execute loggers.  
  
 For Active Mq and jms :  
-* add javax.jms.jar and activemq-all.jar into library.  
+* add `javax.jms.jar and activemq-all.jar` into library.  
 * And logback will use the jndi.properties to get the details so by default getContext() by default will pick from local propertied jndi file . so even this has to be in classpath.  
 
 
